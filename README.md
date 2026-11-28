@@ -14,7 +14,7 @@ dengue-dashboard/
 │   ├── requirements.txt
 │   └── database.db     ← Auto-created on first run
 ├── frontend/
-│   └── index.html      ← Full dashboard UI
+│   └── index.html      ← Full dashboard UI.  
 └── README.md
 ```
 
